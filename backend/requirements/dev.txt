@@ -216,7 +216,7 @@ kiwisolver==1.4.9
     # via matplotlib
 kubernetes==31.0.0
     # via onyx
-litellm==1.81.6
+litellm==1.83.7
     # via onyx
 mako==1.2.4
     # via alembic
@@ -367,12 +367,12 @@ python-dateutil==2.8.2
     #   jupyter-client
     #   kubernetes
     #   matplotlib
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via
     #   litellm
     #   pydantic-settings
     #   pytest-dotenv
-python-multipart==0.0.22
+python-multipart==0.0.27
     # via mcp
 pytokens==0.4.1
     # via black
