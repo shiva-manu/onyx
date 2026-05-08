@@ -188,7 +188,7 @@ kombu==5.5.4
     # via celery
 kubernetes==31.0.0
     # via onyx
-litellm==1.81.6
+litellm==1.83.7
     # via onyx
 markdown-it-py==4.0.0
     # via rich
@@ -319,11 +319,11 @@ python-dateutil==2.8.2
     #   botocore
     #   celery
     #   kubernetes
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via
     #   litellm
     #   pydantic-settings
-python-multipart==0.0.22
+python-multipart==0.0.27
     # via mcp
 pywin32==311 ; sys_platform == 'win32'
     # via mcp
